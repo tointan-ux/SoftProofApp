@@ -397,8 +397,8 @@
       },
       "WriteableBitmapEx": {
         "type": "Transitive",
-        "resolved": "1.6.8",
-        "contentHash": "DmMeRt3Zr+xu21U9uY9baniMlX86nSKRBoUvFXZilsk553Him37OX04nE2ctJtPHONbVD/iB1dsIfQx+r1LH0Q=="
+        "resolved": "1.6.11",
+        "contentHash": "TRMqFpjSW4Fw29h2SFMURPYY9eLO28nwA75G9Pnx/ejZt8l9d9bPi7Ewu9Leatv5f6VF3AxtAEsJg9jlBAhdOg=="
       },
       "softproof.colormanagement": {
         "type": "Project",
@@ -442,7 +442,7 @@
           "SoftProof.Core": "[0.1.0-preview, )",
           "SoftProof.RIPParsers": "[0.1.0-preview, )",
           "System.Drawing.Common": "[8.0.5, )",
-          "WriteableBitmapEx": "[1.6.8, )"
+          "WriteableBitmapEx": "[1.6.11, )"
         }
       }
     }
